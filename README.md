@@ -5,7 +5,7 @@
 
 ### Explanation - Any one use case from Unit 5 and write the prompt for that with the unit 2 Prompt types given above.
 
-Procedure:
+### Procedure:
 1.	Define the Scenario and Use Case:
 Scenario:
 The manufacturing industry is looking to reduce manual monitoring and increase efficiency through automation. The system will utilize IoT devices and embedded controllers to automate equipment, monitor performance, and enable predictive maintenance. The goal is to streamline the production process, minimize downtime, and enhance energy efficiency.
@@ -44,6 +44,8 @@ Prompt Size Limitations:
 → Manageable chunks: “Translate the first 1000 words into Tamil, then continue.”
 &  “Give me 50 examples of AI applications.”
 → Adjust for size: “Give me 10 AI applications at a time.”
+
+### Output
 
 ### 1. Zero-shot Prompting
 
